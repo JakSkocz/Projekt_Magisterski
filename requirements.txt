@@ -1,0 +1,11 @@
+numpy
+matplotlib
+wfdb
+scipy
+scikit-learn
+tensorflow
+seaborn
+deap
+joblib
+tqdm
+xgboost
